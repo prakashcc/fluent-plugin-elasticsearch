@@ -1,0 +1,3 @@
+# .github folder
+
+The `.github` folder contains GitHub-specific configuration files that control automated workflows and repository management features. Based on the presence of `dependabot.yml`, this folder is responsible for configuring Dependabot, GitHub's automated dependency update tool, which monitors the project's dependencies for security vulnerabilities and outdated packages, automatically creating pull requests to keep dependencies up-to-date and secure.
